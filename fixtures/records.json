@@ -1,0 +1,169 @@
+{
+  "rules": {
+    "minFlow": 5,
+    "dayslot": [
+      10,
+      54
+    ],
+    "holdMaxTicks": 12,
+    "sampleTicks": 8,
+    "bottles": 2,
+    "bins": [
+      [
+        0,
+        1,
+        2.0
+      ],
+      [
+        1,
+        2,
+        2.6
+      ],
+      [
+        2,
+        3,
+        1.8
+      ]
+    ]
+  },
+  "signatures": {
+    "sand": [
+      0.9,
+      1.7
+    ],
+    "bubble": [
+      1.5,
+      2.8
+    ]
+  },
+  "events": [
+    {
+      "device": "gate",
+      "kind": "position",
+      "tick": 11,
+      "opening": 0.35
+    },
+    {
+      "device": "sound",
+      "kind": "echo",
+      "tick": 18,
+      "freq": "low",
+      "depth": [
+        2,
+        3
+      ],
+      "response": [
+        4.7,
+        5.1
+      ]
+    },
+    {
+      "device": "sound",
+      "kind": "echo",
+      "tick": 18,
+      "freq": "high",
+      "depth": [
+        2,
+        3
+      ],
+      "response": [
+        8.1,
+        9.0
+      ]
+    },
+    {
+      "device": "bottle",
+      "kind": "drop",
+      "tick": 20,
+      "id": "w1",
+      "target": 2.6
+    },
+    {
+      "device": "gate",
+      "kind": "position",
+      "tick": 22,
+      "opening": 0.58
+    },
+    {
+      "device": "flow",
+      "kind": "section",
+      "tick": 24,
+      "speed": [
+        0.9,
+        1.2
+      ],
+      "downstream": [
+        5.1,
+        5.7
+      ]
+    },
+    {
+      "device": "bottle",
+      "kind": "closed",
+      "tick": 25,
+      "id": "w1",
+      "closedDepth": [
+        1.6,
+        1.8
+      ]
+    },
+    {
+      "device": "lab",
+      "kind": "sample",
+      "tick": 30,
+      "id": "w1",
+      "sandGPerL": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "device": "sound",
+      "kind": "echo",
+      "tick": 29,
+      "freq": "low",
+      "depth": [
+        1,
+        2
+      ],
+      "response": [
+        2.1,
+        2.5
+      ]
+    },
+    {
+      "device": "sound",
+      "kind": "echo",
+      "tick": 29,
+      "freq": "high",
+      "depth": [
+        1,
+        2
+      ],
+      "response": [
+        2.5,
+        3.8
+      ]
+    },
+    {
+      "device": "bottle",
+      "kind": "closed",
+      "tick": 38,
+      "id": "w2",
+      "closedDepth": [
+        2.4,
+        2.7
+      ]
+    },
+    {
+      "device": "lab",
+      "kind": "sample",
+      "tick": 43,
+      "id": "w2",
+      "sandGPerL": [
+        2,
+        2.6
+      ]
+    }
+  ]
+}
